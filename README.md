@@ -1,15 +1,18 @@
 # Emoji
+
 ### Student Information
 
 - **Name:**
+  YIJUN LU
 - **Student Number:**
+  041165358
 
 ### Feedback Request
 
 To help improve future assignments, please provide your feedback on the difficulty of this task, considering the use of AI tools that might affect the coding process. You can respond using one of the following:
 
 - **Easy**
-- **Medium**
+- **Medium** ☑️
 - **Difficult**
 
 If you would like, you can also share a brief explanation of any challenges you encountered or suggestions for improving the assignment.
